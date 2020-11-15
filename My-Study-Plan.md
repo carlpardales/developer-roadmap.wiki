@@ -182,7 +182,7 @@ While I am already knowledgeable on some of the subjects/technologies and have u
    - [x] Authentication
       - [ ] 0Auth
       - [ ] Basic Authentication
-      - [x] Token Authentication_(Learned through online course and used in [Reactivities.](https://github.com/carlpardales/reactivities))_
+      - [x] Token Authentication _(Learned through online course and used in [Reactivities.](https://github.com/carlpardales/reactivities))_
       - [x] JWT _(Learned through online course and used in [Reactivities.](https://github.com/carlpardales/reactivities))_
       - [ ] Cookie Based
       - [ ] OpenID
@@ -196,17 +196,17 @@ While I am already knowledgeable on some of the subjects/technologies and have u
    - [ ] Server Side
       - [ ] Redis
 - [ ] Web Security
-      - [ ] Hashing Algorithms
-         - [ ] MD5 and why not to use it
-         - [ ] SHA Family
-         - [ ] scrypt
-         - [ ] bcrypt
-      - [ ] Security
-         - [ ] HTTPS
-         - [ ] Content Security Policy
-         - [ ] CORS
-         - [ ] SSL/TLS
-         - [ ] OWASP Security Risks
+   - [ ] Hashing Algorithms
+      - [ ] MD5 and why not to use it
+      - [ ] SHA Family
+      - [ ] scrypt
+      - [ ] bcrypt
+   - [ ] Security
+      - [ ] HTTPS
+      - [ ] Content Security Policy
+      - [ ] CORS
+      - [ ] SSL/TLS
+      - [ ] OWASP Security Risks
 - [ ] Testing
    - [ ] Integration Testing
    - [ ] Unit Testing
