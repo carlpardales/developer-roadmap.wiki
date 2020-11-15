@@ -7,14 +7,14 @@ While I am already knowledgeable on some of the subjects/technologies and have u
 
 ## Common Skills
 - [x] Git - Version Control
-- [ ] Basic Terminal Usage
-- [ ] Data Structures & Algorithm
+- [x] Basic Terminal Usage
+- [x] _Data Structures & Algorithm (Reviewing)_
 - [x] GitHub
 - [ ] Licenses
 - [ ] Semantic Versioning
 - [ ] SSH
 - [ ] HTTP/HTTPS and APIs
-- [ ] Design Patterns
+- [x] Design Patterns
 - [ ] Character Encoding
 
 ## Front-end
@@ -30,36 +30,36 @@ While I am already knowledgeable on some of the subjects/technologies and have u
    - [ ] Writing Semantic HTML
    - [ ] Forms and Validations
    - [ ] Conventions and Best Practices
-   - [ ] Acccessibility
+   - [ ] Accessibility
    - [ ] SEO Basics
 - [x] CSS
-   - [ ] Learn the basics
-   - [ ] Making Layouts
-      - [ ] Floats
-      - [ ] Positioning
-      - [ ] Display
-      - [ ] Box Model
-      - [ ] CSS Grid
-      - [ ] Flex Box
-   - [ ] Responsive Design and Media Queries
+   - [x] Learn the basics
+   - [x] Making Layouts
+      - [x] Floats
+      - [x] Positioning
+      - [x] Display
+      - [x] Box Model
+      - [x] CSS Grid
+      - [x] Flex Box
+   - [x] Responsive Design and Media Queries
 - [x] JavaScript
-   - [ ] Syntax and Basic Constructs
-   - [ ] Learn DOM Manipulation
-   - [ ] Learn Fetch API / Ajax (XHR)
-   - [ ] ES6+ and modular JavaScript
-   - [ ] Understand concepts: Hoisting, Event Bubbling, Scope, Prototype, Shadow DOM, strict
-- [ ] Version Control Systems
-   - [ ] Basic Usage of Git
-   - [ ] Repo Hosting Services
-      - [ ] GitHub
-      - [ ]  GitLab
+   - [x] Syntax and Basic Constructs
+   - [x] Learn DOM Manipulation
+   - [x] Learn Fetch API / Ajax (XHR)
+   - [x] ES6+ and modular JavaScript
+   - [ ] _Understand concepts: Hoisting, Event Bubbling, Scope, Prototype, Shadow DOM, strict_
+- [x] Version Control Systems
+   - [x] Basic Usage of Git
+   - [x] Repo Hosting Services
+      - [x] GitHub
+      - [x]  GitLab
 - [ ] Web Security (At least a basic knowledge of the following:)
    - [ ] HTTPS
    - [ ] CORS
    - [ ] Content Security Policy
    - [ ] OWASP Security Risks
 - [ ] Package Managers
-   - [ ] npm
+   - [x] npm
    - [ ] yarn
 - [ ] CSS Architecture ( With modern frameworks and CSS-in-JS, this is not a worry anymore but still good to get familiarised with BEM at least. )
    - [ ] BEM
@@ -71,14 +71,14 @@ While I am already knowledgeable on some of the subjects/technologies and have u
       - [ ] npm scripts
    - [ ] Module Bundlers
       - [ ] Webpack
-   - [ ] Linters and Formatters
-      - [ ] Prettier
-      - [ ] ESLint
-- [ ] Frameworks
-   - [ ] React.js
-      - [ ] State Management
+   - [x] Linters and Formatters
+      - [x] Prettier
+      - [x] ESLint
+- [x] Frameworks
+   - [x] React.js
+      - [x] State Management
          - [ ] Redux
-         - [ ] MobX
+         - [x] MobX _(Learned through online course and used in [Reactivities.](https://github.com/carlpardales/reactivities))_
 - [ ] Modern CSS
    - [ ] Styled Component
    - [ ] CSS Module
@@ -90,7 +90,7 @@ While I am already knowledgeable on some of the subjects/technologies and have u
    - [ ] JS-based and better to use with framework-based JavaScript applications
       - [ ] Reactstrap
       - [ ] Material UI
-   - [ ] CSS-first frameworks which don't come with JavaScript components by default
+   - [x] CSS-first frameworks which don't come with JavaScript components by default
       - [x] Semantic UI
       - [x] AntD Pro
       - [ ] Bootstrap
@@ -99,8 +99,8 @@ While I am already knowledgeable on some of the subjects/technologies and have u
    - [ ] react-testing-library
    - [ ] Cypress
    - [ ] Enzyme
-- [ ] Type Checkers
-   - [ ] TypeScript
+- [x] Type Checkers
+   - [x] TypeScript _(Learned through online course and used in [Reactivities.](https://github.com/carlpardales/reactivities))_
 - [ ] Progressive Web Apps
    - [ ] Web APIs
       - [ ] Storage
@@ -116,7 +116,7 @@ While I am already knowledgeable on some of the subjects/technologies and have u
       - [ ] RAIL Model
       - [ ] Performance Metrics
       - [ ] Using Lighthouse
-      - [ ] Using DevTools
+      - [x] Using DevTools (ReactJs DevTool)
 - [ ] Server Side Rendering (SSR)
    - [ ] React.js
       - [ ] Next.js
@@ -152,20 +152,20 @@ While I am already knowledgeable on some of the subjects/technologies and have u
    - [ ] POSIX Basics (stdin, stdout, stderr, pipes )
    - [ ] Basic Networking Concepts
 - [x] Learn a Language ( Make sure to learn core details about its runtime: concurrency, memory model etc. )
-   - [ ] JavaScript
-   - [ ] C#
-   - [ ] Java
+   - [x] JavaScript
+   - [x] C#
+   - [x] Java _( Basic knowledge from previous roles )_
 - [ ] Version Control Systems
-   - [ ] Basic Usage of Git
-   - [ ] Repo Hosting Services
-      - [ ] GitHub
-      - [ ] GitLab
+   - [x] Basic Usage of Git
+   - [x] Repo Hosting Services
+      - [x] GitHub
+      - [x] GitLab
 - [ ] Relational Databases
    - [x] Oracle PL/SQL
    - [x] MS SQL
    - [ ] PostgreSQL
-- [ ] NoSQL Databases
-   - [ ] MongoDB
+- [x] NoSQL Databases
+   - [x] MongoDB
 - [ ] More about Databases
    - [ ] ORMs
    - [ ] ACID
@@ -179,11 +179,11 @@ While I am already knowledgeable on some of the subjects/technologies and have u
 - [ ] APIs
    - [ ] REST (Read Roy Fielding's paper)
    - [ ] JSON APIs
-   - [ ] Authentication
+   - [x] Authentication
       - [ ] 0Auth
       - [ ] Basic Authentication
-      - [ ] Token Authentication
-      - [ ] JWT
+      - [x] Token Authentication_(Learned through online course and used in [Reactivities.](https://github.com/carlpardales/reactivities))_
+      - [x] JWT _(Learned through online course and used in [Reactivities.](https://github.com/carlpardales/reactivities))_
       - [ ] Cookie Based
       - [ ] OpenID
       - [ ] SAML
@@ -213,18 +213,18 @@ While I am already knowledgeable on some of the subjects/technologies and have u
    - [ ] Functional Testing
 - [ ] CI/CD
 - [ ] Design and Development Principles
-   - [ ] SOLID
-   - [ ] KISS
-   - [ ] YAGNI
-   - [ ] DRY
-   - [ ] GOF Patterns
+   - [x] SOLID
+   - [x] KISS
+   - [x] YAGNI
+   - [x] DRY
+   - [x] GOF Patterns
    - [ ] Domain Driven Design
    - [ ] Test Driven Development
 - [ ] Architectural Patterns
    - [ ] Monolithic Apps
-   - [ ] Microservices
+   - [x] Microservices
    - [ ] SOA
-   - [ ] CQRS and Event Sourcing
+   - [x] CQRS and Event Sourcing
    - [ ] Serverless
 - [ ] Search Engines
    - [ ] Elasticsearch
