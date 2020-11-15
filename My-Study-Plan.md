@@ -1,0 +1,279 @@
+# My Study Plan [DRAFT]
+> _"A goal without a plan is just a wish." - Antoine de Saint-Exupéry_
+
+Inspired by [EVGomes](https://github.com/evgomes/developer-roadmap#-personal-study-plan), I created my own study plan based on this Web Developer Roadmap for 2020.
+
+While I am already knowledgeable on some of the subjects/technologies and have used them in my previous and current roles, I am adding them here to track those I already know, queued for studying or revisiting for reviewing/updating.
+
+## Common Skills
+- [x] Git - Version Control
+- [ ] Basic Terminal Usage
+- [ ] Data Structures & Algorithm
+- [x] GitHub
+- [ ] Licenses
+- [ ] Semantic Versioning
+- [ ] SSH
+- [ ] HTTP/HTTPS and APIs
+- [ ] Design Patterns
+- [ ] Character Encoding
+
+## Front-end
+- [ ] Internet
+   - [ ] How does internet work?
+   - [ ] What is HTTP
+   - [ ] Browsers and How they work?
+   - [ ] DNS and how it works?
+   - [ ] What is Domain Name?
+   - [ ] What is hosting?
+- [x] HTML
+   - [ ] Learn the basics
+   - [ ] Writing Semantic HTML
+   - [ ] Forms and Validations
+   - [ ] Conventions and Best Practices
+   - [ ] Acccessibility
+   - [ ] SEO Basics
+- [x] CSS
+   - [ ] Learn the basics
+   - [ ] Making Layouts
+      - [ ] Floats
+      - [ ] Positioning
+      - [ ] Display
+      - [ ] Box Model
+      - [ ] CSS Grid
+      - [ ] Flex Box
+   - [ ] Responsive Design and Media Queries
+- [x] JavaScript
+   - [ ] Syntax and Basic Constructs
+   - [ ] Learn DOM Manipulation
+   - [ ] Learn Fetch API / Ajax (XHR)
+   - [ ] ES6+ and modular JavaScript
+   - [ ] Understand concepts: Hoisting, Event Bubbling, Scope, Prototype, Shadow DOM, strict
+- [ ] Version Control Systems
+   - [ ] Basic Usage of Git
+   - [ ] Repo Hosting Services
+      - [ ] GitHub
+      - [ ]  GitLab
+- [ ] Web Security (At least a basic knowledge of the following:)
+   - [ ] HTTPS
+   - [ ] CORS
+   - [ ] Content Security Policy
+   - [ ] OWASP Security Risks
+- [ ] Package Managers
+   - [ ] npm
+   - [ ] yarn
+- [ ] CSS Architecture ( With modern frameworks and CSS-in-JS, this is not a worry anymore but still good to get familiarised with BEM at least. )
+   - [ ] BEM
+- [ ] CSS Preprocessors ( With modern frameworks. push towards CSS-in-JS, these may not be needed anymore but still a good idea to familiarise with. )
+   - [ ] Sass
+   - [ ] PostCSS
+- [ ] Build Tools
+   - [ ] Task Runners
+      - [ ] npm scripts
+   - [ ] Module Bundlers
+      - [ ] Webpack
+   - [ ] Linters and Formatters
+      - [ ] Prettier
+      - [ ] ESLint
+- [ ] Frameworks
+   - [ ] React.js
+      - [ ] State Management
+         - [ ] Redux
+         - [ ] MobX
+- [ ] Modern CSS
+   - [ ] Styled Component
+   - [ ] CSS Module
+- [ ] Web Components
+   - [ ] HTML Templates
+   - [ ] Custom Elements
+   - [ ] Shadow DOM
+- [ ] CSS Frameworks
+   - [ ] JS-based and better to use with framework-based JavaScript applications
+      - [ ] Reactstrap
+      - [ ] Material UI
+   - [ ] CSS-first frameworks which don't come with JavaScript components by default
+      - [x] Semantic UI
+      - [x] AntD Pro
+      - [ ] Bootstrap
+- [ ] Testing ( Difference between Unit, Integration and Functional tests and how to write them using the following tools. )
+   - [ ] Jest
+   - [ ] react-testing-library
+   - [ ] Cypress
+   - [ ] Enzyme
+- [ ] Type Checkers
+   - [ ] TypeScript
+- [ ] Progressive Web Apps
+   - [ ] Web APIs
+      - [ ] Storage
+      - [ ] Web Sockets
+      - [ ] Service Workers
+      - [ ] Location
+      - [ ] Notifications
+      - [ ] Device Orientation
+      - [ ] Payments
+      - [ ] Credentials
+   - [ ] Calculating, Measuring and Improving Performance
+      - [ ] PRPL Pattern
+      - [ ] RAIL Model
+      - [ ] Performance Metrics
+      - [ ] Using Lighthouse
+      - [ ] Using DevTools
+- [ ] Server Side Rendering (SSR)
+   - [ ] React.js
+      - [ ] Next.js
+- [ ] GraphQL
+   - [ ] Apollo
+- [ ] Static Site Generators
+   - [ ] Next.js
+   - [ ] GatsbyJS
+- [ ] Mobile Applications
+   - [ ] React Native
+
+## Back-end
+- [ ] Internet
+   - [ ] How does internet work?
+   - [ ] What is HTTP
+   - [ ] Browsers and How they work?
+   - [ ] DNS and how it works?
+   - [ ] What is Domain Name?
+   - [ ] What is hosting?
+- [x] Basic Front-end Knowledge
+   - [x] HTML
+   - [x] CSS
+   - [x] JavaScript
+- [ ] OS and General Knowledge
+   - [ ] Terminal Usage
+   - [ ] How OSs Work in General
+   - [ ] Process Management
+   - [ ] Threads and Concurrency
+   - [ ] Basic Terminal Commands ( grep, awk, sed, lsof, curl, wget, tail, head, less, find ssh, kill )
+   - [ ] Memory Management
+   - [ ] Interprocess Communication
+   - [ ] I/O Management
+   - [ ] POSIX Basics (stdin, stdout, stderr, pipes )
+   - [ ] Basic Networking Concepts
+- [x] Learn a Language ( Make sure to learn core details about its runtime: concurrency, memory model etc. )
+   - [ ] JavaScript
+   - [ ] C#
+   - [ ] Java
+- [ ] Version Control Systems
+   - [ ] Basic Usage of Git
+   - [ ] Repo Hosting Services
+      - [ ] GitHub
+      - [ ] GitLab
+- [ ] Relational Databases
+   - [x] Oracle PL/SQL
+   - [x] MS SQL
+   - [ ] PostgreSQL
+- [ ] NoSQL Databases
+   - [ ] MongoDB
+- [ ] More about Databases
+   - [ ] ORMs
+   - [ ] ACID
+   - [ ] Transactions
+   - [ ] N+1 Problem
+   - [ ] Database Normalization
+   - [ ] Indexes and how they work
+   - [ ] Data Replication
+   - [ ] Sharding Strategies
+   - [ ] CAP Theorem
+- [ ] APIs
+   - [ ] REST (Read Roy Fielding's paper)
+   - [ ] JSON APIs
+   - [ ] Authentication
+      - [ ] 0Auth
+      - [ ] Basic Authentication
+      - [ ] Token Authentication
+      - [ ] JWT
+      - [ ] Cookie Based
+      - [ ] OpenID
+      - [ ] SAML
+   - [ ] SOAP
+   - [ ] Open API Spec and Swagger
+   - [ ] HATEOAS
+- [ ] Caching
+   - [ ] CDN
+   - [ ] Client Side
+   - [ ] Server Side
+      - [ ] Redis
+- [ ] Web Security
+      - [ ] Hashing Algorithms
+         - [ ] MD5 and why not to use it
+         - [ ] SHA Family
+         - [ ] scrypt
+         - [ ] bcrypt
+      - [ ] Security
+         - [ ] HTTPS
+         - [ ] Content Security Policy
+         - [ ] CORS
+         - [ ] SSL/TLS
+         - [ ] OWASP Security Risks
+- [ ] Testing
+   - [ ] Integration Testing
+   - [ ] Unit Testing
+   - [ ] Functional Testing
+- [ ] CI/CD
+- [ ] Design and Development Principles
+   - [ ] SOLID
+   - [ ] KISS
+   - [ ] YAGNI
+   - [ ] DRY
+   - [ ] GOF Patterns
+   - [ ] Domain Driven Design
+   - [ ] Test Driven Development
+- [ ] Architectural Patterns
+   - [ ] Monolithic Apps
+   - [ ] Microservices
+   - [ ] SOA
+   - [ ] CQRS and Event Sourcing
+   - [ ] Serverless
+- [ ] Search Engines
+   - [ ] Elasticsearch
+- [ ] Message Brokers
+   - [ ] RabbitMQ
+- [ ] Containerization versus Virtualization
+   - [ ] Docker
+- [ ] GraphQL
+   - [ ] Apollo
+- [ ] Graph Databases
+   - [ ] Neo4j
+- [ ] WebSockets
+- [ ] Web Servers
+   - [ ] Nginx
+   - [ ] Apache
+   - [ ] MS IIS
+- [ ] Building For Scale
+   - [ ] Mitigation Strategies: Graceful, Degradation, Throttling, Backpressure, Loadshifting, Circuit Breaker
+   - [ ] Difference between Instrumentation, Monitoring and Telemetry
+   - [ ] Migration Strategies
+   - [ ] Horizontal versus Vertical Scaling
+   - [ ] Building with Observability in mind ( Metrics logging and other observable items that could help in debugging and solving issues. )
+
+## DevOps
+- [x] Learn a Programming Language
+   - [x] C++
+   - [x] C
+- [ ] Understand different OS Concepts
+   - [ ] Process Management
+   - [ ] Threads and Concurrency
+   - [ ] Sockets
+   - [ ] POSIX Basics (stdin, stdout, stderr, pipes )
+   - [ ] Basic Networking Concepts
+   - [ ] Startup Management (intid)
+   - [ ] Service Management (systemd)
+   - [ ] I/O Management
+   - [ ] Virtualization
+   - [ ] Memory/Storage
+   - [ ] File Systems
+- [ ] CI/CD Tools
+   - [ ] GitHub Actions
+   - [ ] Gitlab CI
+   - [ ] Jenkins
+   - [ ] Azure DevOps
+- [ ] Infrastructure as Code
+   - [ ] Containers
+      - [ ] Docker
+   - [ ] Container Orchestration
+      - [ ] Kubernetes
+- [ ] Cloud Providers
+   - [ ] AWS
+   - [x] Azure
