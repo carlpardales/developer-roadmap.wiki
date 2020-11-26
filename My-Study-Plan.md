@@ -18,13 +18,13 @@ While I am already knowledgeable on some of the subjects/technologies and have u
 - [ ] Character Encoding
 
 ## Front-end
-- [ ] Internet
-   - [ ] How does internet work?
-   - [ ] What is HTTP
-   - [ ] Browsers and How they work?
-   - [ ] DNS and how it works?
-   - [ ] What is Domain Name?
-   - [ ] What is hosting?
+- [x] [Internet](https://roadmap.sh/frontend/resources)
+   - [x] How does internet work?
+   - [x] What is HTTP
+   - [x] Browsers and How they work?
+   - [x] DNS and how it works?
+   - [x] What is Domain Name?
+   - [x] What is hosting?
 - [x] HTML
    - [ ] Learn the basics
    - [ ] Writing Semantic HTML
