@@ -25,12 +25,12 @@ While I am already knowledgeable on some of the subjects/technologies and have u
    - [x] DNS and how it works?
    - [x] What is Domain Name?
    - [x] What is hosting?
-- [x] HTML
-   - [ ] Learn the basics
-   - [ ] Writing Semantic HTML
-   - [ ] Forms and Validations
-   - [ ] Conventions and Best Practices
-   - [ ] Accessibility
+- [x] [HTML]((https://roadmap.sh/frontend/resources)
+   - [x] Learn the basics
+   - [x] Writing Semantic HTML
+   - [x] Forms and Validations
+   - [x] Conventions and Best Practices
+   - [x] Accessibility
    - [ ] SEO Basics
 - [x] CSS
    - [x] Learn the basics
