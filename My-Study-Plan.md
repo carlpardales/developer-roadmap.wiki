@@ -32,7 +32,7 @@ While I am already knowledgeable on some of the subjects/technologies and have u
    - [x] Conventions and Best Practices
    - [x] Accessibility
    - [ ] SEO Basics
-- [x] CSS
+- [x] [CSS](https://github.com/carlpardales/developer-roadmap/wiki/Frontend-Development)
    - [x] Learn the basics
    - [x] Making Layouts
       - [x] Floats
