@@ -13,7 +13,7 @@ While I am already knowledgeable on some of the subjects/technologies and have u
 - [ ] Licenses
 - [ ] Semantic Versioning
 - [ ] SSH
-- [ ] HTTP/HTTPS and APIs
+- [x] HTTP/HTTPS and APIs
 - [x] Design Patterns
 - [ ] Character Encoding
 
@@ -42,12 +42,12 @@ While I am already knowledgeable on some of the subjects/technologies and have u
       - [x] CSS Grid
       - [x] Flex Box
    - [x] Responsive Design and Media Queries
-- [x] JavaScript
+- [x] [JavaScript](https://roadmap.sh/frontend/resources)
    - [x] Syntax and Basic Constructs
    - [x] Learn DOM Manipulation
    - [x] Learn Fetch API / Ajax (XHR)
    - [x] ES6+ and modular JavaScript
-   - [ ] _Understand concepts: Hoisting, Event Bubbling, Scope, Prototype, Shadow DOM, strict_
+   - [x] _Understand concepts: Hoisting, Event Bubbling, Scope, Prototype, Shadow DOM, strict_
 - [x] Version Control Systems
    - [x] Basic Usage of Git
    - [x] Repo Hosting Services
